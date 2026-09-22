@@ -74,8 +74,8 @@ export default function Welcome() {
             services: [
                 {
                     id: 'civil',
-                    title: 'Ingeniería Civil & Remodelaciones',
-                    desc: 'Remodelación integral, obra negra y blanca. Construcción comercial, industrial y habitacional. Instalaciones sanitarias, sistemas contra incendios y aire acondicionado.',
+                    title: 'Ingeniería Civil & Remodelaciones Industriales',
+                    desc: 'Remodelación integral, infraestructura comercial, industrial y habitacional. Sistemas contra incendios bajo normativa NFPA, redes sanitarias y adecuación de plantas.',
                     modal: {
                         title: 'INGENIERÍA CIVIL & ARQUITECTURA',
                         subtitle: 'Infraestructura y Acabados de Alto Nivel',
@@ -83,42 +83,41 @@ export default function Welcome() {
                             'Transformamos espacios críticos en entornos funcionales y estéticos bajo normativas internacionales.',
                         gallery: [
                             {
-                                src: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=800',
-                                label: 'Construcción Industrial',
+                                src: 'assets/img/roraima in.jpg',
+                                label: 'Remodelación Corporativa y Hotelera',
                             },
                             {
-                                src: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800',
-                                label: 'Arquitectura Corporativa',
+                                src: 'assets/img/pdvsa.jpg',
+                                label: 'Infraestructura Industrial',
                             },
                         ],
                         sections: [
                             {
-                                title: 'Construcción y Remodelación',
+                                title: 'Construcción y Adecuación de Plantas',
                                 items: [
-                                    'Remodelación integral de centros comerciales y habitacionales',
-                                    'Ejecución de infraestructura para el sector salud (Clínicas y Hospitales)',
-                                    'Construcción de bases operativas industriales para el sector petrolero',
-                                    'Mampostería, Drywall y acabados de lujo para hotelería (Caso Roraima Inn)',
-                                    'Instalaciones sanitarias y sistemas de iluminación arquitectónica',
+                                    'Remodelación integral de centros industriales, comerciales y corporativos',
+                                    'Ejecución de infraestructura sanitaria y salas de alto requerimiento higiénico',
+                                    'Construcción y adecuación de bases operativas para el sector petrolero',
+                                    'Mampostería estructural, tabiquería técnica y acabados de alta resistencia',
+                                    'Instalaciones sanitarias, canalizaciones pluviales e iluminación arquitectónica',
                                 ],
                             },
                             {
-                                title: 'Gestión de Proyectos',
+                                title: 'Gestión y Supervisión Técnica',
                                 items: [
-                                    'Diseño arquitectónico conceptual y de detalle',
-                                    'Cómputos métricos y presupuestos para licitaciones',
-                                    'Supervisión de obra con ingenieros residentes',
-                                    'Cumplimiento COVENIN e ISO 9001:2015',
+                                    'Diseño conceptual, básico y de detalle',
+                                    'Cómputos métricos y presupuestos de alta precisión para licitaciones',
+                                    'Supervisión residente con estricto control de calidad y seguridad',
+                                    'Alineación rigurosa con normativas COVENIN e ISO 9001:2015',
                                 ],
                             },
                             {
                                 title: 'Instalaciones Especializadas',
                                 items: [
-                                    'Sistemas sanitarios (agua fría, caliente y cloacas)',
-                                    'Sistemas contra incendios (NFPA)',
-                                    'Aire acondicionado (Voice, Split y Central)',
-                                    'Mampostería, Drywall y cielos falsos',
-                                    'Iluminación arquitectónica',
+                                    'Redes de distribución hidrosanitarias industriales (agua fría, caliente y residuales)',
+                                    'Sistemas de protección pasiva y extinción contra incendios (NFPA)',
+                                    'Cielos falsos, tabiquería acústica y pisos de alto tránsito',
+                                    'Sistemas de iluminación LED industrial y de emergencia',
                                 ],
                             },
                         ],
@@ -127,7 +126,7 @@ export default function Welcome() {
                 {
                     id: 'vialidad',
                     title: 'Vialidad & Movimiento de Tierra',
-                    desc: 'Preparación de terrenos, construcción de terrazas, deforestación y mantenimiento mayor de vías industriales y petroleras.',
+                    desc: 'Preparación de terrenos, construcción de terrazas para plantas energéticas, deforestación técnica y mantenimiento mayor de vialidad industrial y petrolera.',
                     modal: {
                         title: 'VIALIDAD & MOVIMIENTO DE TIERRA',
                         subtitle: 'Logística y Maquinaria Pesada',
@@ -135,31 +134,31 @@ export default function Welcome() {
                             'Solidez desde la base: Preparación de terrenos para el desarrollo energético nacional.',
                         gallery: [
                             {
-                                src: 'https://images.unsplash.com/photo-1533073526757-2c8ca1df9f1c?auto=format&fit=crop&q=80&w=800',
-                                label: 'Desarrollo de Terrazas',
+                                src: 'assets/img/pdvsa.jpg',
+                                label: 'Desarrollo de Terrazas Industriales',
                             },
                             {
-                                src: 'https://images.unsplash.com/photo-1533073526757-2c8ca1df9f1c?auto=format&fit=crop&q=80&w=800',
-                                label: 'Maquinaria Pesada',
+                                src: 'assets/img/Ingeobras-5.png',
+                                label: 'Maquinaria y Movimiento de Tierra',
                             },
                         ],
                         sections: [
                             {
                                 title: 'Movimiento de Tierra Especializado',
                                 items: [
-                                    'Deforestación y limpieza técnica de terrenos industriales',
-                                    'Construcción de terrazas para conjuntos residenciales industriales (Caso PDVSA)',
-                                    'Nivelación, compactación y preparación de suelos de alta carga',
-                                    'Excavaciones masivas y transporte de agregados',
+                                    'Deforestación técnica y desmalezado de terrenos industriales',
+                                    'Construcción y perfilado de terrazas para campamentos e instalaciones (Caso PDVSA)',
+                                    'Nivelación, compactación y estabilización de suelos para cargas pesadas',
+                                    'Excavaciones masivas, conformación de taludes y transporte de agregados',
                                 ],
                             },
                             {
-                                title: 'Infraestructura Vial',
+                                title: 'Infraestructura Vial y Drenajes',
                                 items: [
-                                    'Construcción y rehabilitación de vías industriales y petroleras',
-                                    'Mantenimiento mayor de redes de vialidad estratégica',
-                                    'Construcción de caminerías de concreto y miradores (Caso Parque Cachamay)',
-                                    'Canalización de aguas pluviales y drenajes viales',
+                                    'Construcción y rehabilitación de vías de penetración industrial y petrolera',
+                                    'Mantenimiento mayor y bacheo de redes viales estratégicas',
+                                    'Construcción de caminerías de concreto armado y miradores (Caso Parque Cachamay)',
+                                    'Canalización técnica de aguas pluviales, cunetas y obras de arte viales',
                                 ],
                             },
                         ],
@@ -167,53 +166,58 @@ export default function Welcome() {
                 },
                 {
                     id: 'electromechanical',
-                    title: 'Ingeniería Electromecánica',
-                    desc: 'Acometidas AT/MT, subestaciones y CCMs. Automatización industrial con PLC y SCADA. Puesta a tierra, pararrayos e iluminación industrial certificada.',
+                    title: 'Ingeniería Electromecánica, Potencia & Climatización Crítica',
+                    desc: 'Plantas de agua helada (Chillers) para industria farmacéutica y salas limpias. Subestaciones MT/AT hasta 34.5 kV, Centros de Control de Motores (CCM), variadores de frecuencia (VFD) y automatización.',
                     modal: {
-                        title: 'INGENIERÍA ELECTROMECÁNICA',
+                        title: 'INGENIERÍA ELECTROMECÁNICA Y CLIMATIZACIÓN',
                         subtitle:
-                            'INGEOBRAS C.A. - División de Proyectos Críticos',
+                            'INGEOBRAS C.A. - División de Proyectos Críticos & Energía',
                         tagline:
-                            'Excelencia en Ingeniería, Procura y Construcción para el Sector Energético.',
+                            'Excelencia en Ingeniería de Potencia, Automatización y Climatización de Precisión.',
                         gallery: [
                             {
-                                src: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800',
-                                label: 'Sistemas de Potencia',
+                                src: 'assets/img/projects/plusandex/plusandex-chiller.webp',
+                                label: 'Sistemas de Agua Helada & Chillers',
                             },
                             {
-                                src: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&q=80&w=800',
-                                label: 'Transmisión Eléctrica',
+                                src: 'assets/img/projects/plusandex/plusandex-tablero.webp',
+                                label: 'Tableros y Control Electromecánico ABB',
+                            },
+                            {
+                                src: 'assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
+                                label: 'Variadores de Frecuencia VFD 95 kW',
+                            },
+                            {
+                                src: 'assets/img/projects/plusandex/plusandex-laboratorio.webp',
+                                label: 'Salas Limpias & Control Farmacéutico',
                             },
                         ],
                         sections: [
                             {
-                                title: 'Ingeniería y Procura',
+                                title: 'Climatización Industrial & Salas Limpias',
                                 items: [
-                                    'Diseño de Acometidas Eléctricas de Alta y Media Tensión',
-                                    'Sistemas HVAC Industriales y Centros de Carga (CCM)',
-                                    'Automatización, SCADA y Telemetría',
-                                    'Simulaciones ETAP (Cortocircuito y Selectividad)',
-                                    'Planos AutoCAD certificados y tablas de carga dinámicas',
+                                    'Sistemas de generación y distribución de agua helada (Chillers) con manifolds y bombeo',
+                                    'Climatización de precisión para salas limpias y laboratorios fisicoquímicos (Normas GMP)',
+                                    'Aislamiento térmico elastomérico para tuberías de agua helada y balanceo psicrométrico',
+                                    'Filtración de aire de alta eficiencia (HEPA) y control de presiones diferenciales',
                                 ],
                             },
                             {
-                                title: 'Seguridad y Estándares',
+                                title: 'Potencia, Subestaciones & Distribución',
                                 items: [
-                                    'Cumplimiento riguroso de la norma NFPA 70E',
-                                    'Alineación con el Código Eléctrico Nacional',
-                                    'Instalaciones de respaldo crítico (UPS y Generadores)',
-                                    'Auditorías Energéticas y Termografía',
+                                    'Diseño y montaje de subestaciones eléctricas hasta 34.5 kV (Caso CTR PDVSA)',
+                                    'Centros de Control de Motores (CCM 480V) y distribución de fuerza motriz',
+                                    'Coordinación y calibración de protecciones eléctricas en MT (Relés Siemens 7SJ80 - Pellas)',
+                                    'Pruebas estáticas de aislamiento y megado en motores industriales de gran potencia',
                                 ],
                             },
                             {
-                                title: 'Automatización Industrial',
+                                title: 'Automatización & Variación de Frecuencia',
                                 items: [
-                                    'Sistemas PLC y SCADA',
-                                    'Variadores de frecuencia',
-                                    'Main breakers, transfer y synchronization',
-                                    'CCMs (Centros de Control de Motores)',
-                                    'Puesta a tierra y pararrayos',
-                                    'Iluminación vial, industrial y arquitectónica',
+                                    'Integración de variadores de frecuencia de gran potencia (VFD 95 kW Refractarios / 150 HP Relansa)',
+                                    'Sistemas de control autónomo con autómatas programables (PLC) y supervisión SCADA',
+                                    'Tableros de control con protecciones termomagnéticas ABB y contactores magnéticos',
+                                    'Sistemas de puesta a tierra (mallas SPT), pararrayos e iluminación industrial certificada',
                                 ],
                             },
                         ],
@@ -242,179 +246,239 @@ export default function Welcome() {
             projects_title: 'Proyectos Emblemáticos',
             projects: [
                 {
+                    client: 'Laboratorios PlusAndex',
+                    title: 'Climatización Crítica & Planta de Agua Helada',
+                    desc: 'Ingeniería y montaje de sistema central de agua helada (Chillers), loops de distribución aislados, manifold de bombeo y climatización para salas limpias de control de calidad farmacéutico en El Vigía, Mérida.',
+                    logo: 'assets/img/projects/plusandex/plusandex-fachada.webp',
+                    image: 'assets/img/projects/plusandex/plusandex-chiller.webp',
+                    modal: {
+                        title: 'LABORATORIOS PLUSANDEX',
+                        subtitle:
+                            'Ingeniería Farmacéutica & Climatización Crítica',
+                        description:
+                            'Desarrollo e instalación integral de la planta de agua helada y distribución térmica para laboratorios y áreas de producción de Laboratorios PlusAndex en El Vigía, estado Mérida. El proyecto contempló el tendido de líneas matrices de agua helada con aislamiento elastomérico, manifold con bombas centrífugas de alta presión, instrumentación psicrométrica y tableros electromecánicos con protecciones ABB.',
+                        services: [
+                            'Ingeniería y montaje de loop de agua helada (Chillers)',
+                            'Manifold de bombeo de alta presión con manómetros de glicerina',
+                            'Aislamiento térmico elastomérico para tuberías de climatización',
+                            'Adecuación de Laboratorio Fisicoquímico & Salas Limpias (GMP)',
+                            'Tablero de fuerza y control con protecciones termomagnéticas ABB',
+                            'Pruebas hidrostáticas y balanceo de caudales',
+                        ],
+                        scope: 'El Vigía, Edo. Mérida',
+                        duration: 'Agosto 2026',
+                        gallery: [
+                            {
+                                src: 'assets/img/projects/plusandex/plusandex-chiller.webp',
+                                label: 'Tuberías de Agua Helada & Aislamiento',
+                            },
+                            {
+                                src: 'assets/img/projects/plusandex/plusandex-laboratorio.webp',
+                                label: 'Laboratorio Fisicoquímico & Calidad',
+                            },
+                            {
+                                src: 'assets/img/projects/plusandex/plusandex-tablero.webp',
+                                label: 'Tablero de Control y Fuerza ABB',
+                            },
+                            {
+                                src: 'assets/img/projects/plusandex/plusandex-bombeo.webp',
+                                label: 'Manifold de Bombeo e Instrumentación',
+                            },
+                        ],
+                    },
+                },
+                {
+                    client: 'CVG Ferrominera & Refractarios',
+                    title: 'Protecciones de MT & Variadores VFD 95 kW',
+                    desc: 'Estudios de selectividad de protecciones eléctricas 13.8kV/4.16kV en Planta de Pellas, tolvas en acero Hardox 500 y montaje de tableros con variadores de frecuencia de 95 kW en CVG Refractarios.',
+                    logo: 'assets/img/cvg.png',
+                    image: 'assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
+                    modal: {
+                        title: 'CVG FERROMINERA & REFRACTARIOS',
+                        subtitle:
+                            'Potencia Industrial & Metalmecánica Pesada',
+                        description:
+                            'Ejecución de proyectos de alta exigencia para las industrias básicas de Guayana: coordinación de protecciones con relés Siemens Siprotec 7SJ80 en celdas de 13.8 kV / 4.16 kV en Planta de Pellas, diseño y montaje de tolvas antidesgaste en planchas Hardox 500, e ingeniería de tableros de potencia con variadores de frecuencia (VFD 95 kW) y pruebas estáticas de aislamiento para CVG Refractarios.',
+                        services: [
+                            'Coordinación de protecciones eléctricas en 13.8 kV y 4.16 kV',
+                            'Parametrización y pruebas de relés Siemens Siprotec 7SJ80',
+                            'Fabricación de tolvas de desgaste con planchas Hardox 500',
+                            'Ingeniería, montaje y cableado de tableros VFD de 95 kW',
+                            'Protocolo de pruebas estáticas y megado de motores',
+                        ],
+                        scope: 'Puerto Ordaz, Edo. Bolívar',
+                        duration: '2025 - 2026',
+                        gallery: [
+                            {
+                                src: 'assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
+                                label: 'Tableros VFD de 95 kW',
+                            },
+                            {
+                                src: 'assets/img/projects/refractarios/refractarios-motores.webp',
+                                label: 'Conexión y Cableado de Motores',
+                            },
+                            {
+                                src: 'assets/img/projects/refractarios/refractarios-megado.webp',
+                                label: 'Pruebas Estáticas de Aislamiento',
+                            },
+                        ],
+                    },
+                },
+                {
+                    client: 'PDVSA',
+                    title: 'Subestación 34.5 kV & Terrazas Industriales',
+                    desc: 'Facilidades eléctricas en el Centro de Transferencia (CTR) con subestación 34.5 kV, CCM 480V, deforestación técnica y desarrollo de terrazas industriales en Puerto Ordaz.',
+                    logo: 'assets/img/pdvsa.jpg',
+                    image: 'assets/img/pdvsa.jpg',
+                    modal: {
+                        title: 'PDVSA',
+                        subtitle: 'Infraestructura Petrolera & Subestaciones',
+                        description:
+                            'Desarrollo integral de facilidades eléctricas de alta y media tensión en el Centro de Transferencia (CTR), incluyendo subestación de 34.5 kV, Centros de Control de Motores (CCM 480V), transformadores de potencia, así como deforestación y conformación de terrazas masivas para instalaciones petroleras.',
+                        services: [
+                            'Subestación eléctrica de 34.5 kV y transformadores de potencia',
+                            'Centros de Control de Motores (CCM 480V)',
+                            'Deforestación técnica y movimiento masivo de tierra',
+                            'Nivelación y compactación de terrazas de alta carga',
+                            'Mallas de puesta a tierra y sistemas de protección',
+                        ],
+                        scope: 'Faja Petrolífera / Puerto Ordaz',
+                        duration: 'Proyecto Continuo',
+                    },
+                },
+                {
                     client: 'CANTV',
-                    title: 'Mantenimiento de Redes',
-                    desc: 'Mantenimiento mayor programado e imprevisto de redes de cobre y despliegue de Fibra Óptica a nivel nacional, garantizando la conectividad del país.',
+                    title: 'Mantenimiento de Redes & Respaldo Eléctrico',
+                    desc: 'Mantenimiento mayor programado e imprevisto de redes de transmisión, sistemas de alimentación ininterrumpida (UPS y grupos electrógenos) y despliegue de infraestructura a nivel nacional.',
                     logo: 'assets/img/Cantv_logo.png',
                     modal: {
                         title: 'CANTV',
-                        subtitle: 'Telecomunicaciones a Nivel Nacional',
+                        subtitle: 'Telecomunicaciones & Potencia Crítica',
                         description:
-                            'Mantenimiento mayor programado e imprevisto de redes de cobre y despliegue de Fibra Óptica a nivel nacional, garantizando la conectividad del país.',
+                            'Mantenimiento mayor y adecuación eléctrica de centrales telefónicas a nivel nacional, incluyendo acometidas de fuerza, sistemas de alimentación ininterrumpida (UPS y grupos electrógenos) y despliegue de redes.',
                         services: [
                             'Acometidas eléctricas para centrales telefónicas',
-                            'Instalaciones de distribución',
-                            'Sistemas de alimentación ininterrumpida',
-                            'Mantenimiento de redes de cobre',
-                            'Despliegue de fibra óptica',
+                            'Sistemas de respaldo ininterrumpido (UPS y Plantas)',
+                            'Instalaciones de distribución y tableros de transferencia',
+                            'Mantenimiento mayor de redes de transmisión',
+                            'Despliegue y canalización de fibra óptica',
                         ],
                         scope: 'Nacional',
                         duration: 'Desde 2011',
                     },
                 },
-                {
-                    client: 'PDVSA',
-                    title: 'Desarrollo de Terrazas',
-                    desc: 'Deforestación, movimiento de tierra y construcción de terrazas para conjuntos residenciales industriales en Puerto Ordaz.',
-                    logo: 'assets/img/pdvsa.jpg',
-                    modal: {
-                        title: 'PDVSA',
-                        subtitle: 'Infraestructura Industrial',
-                        description:
-                            'Desarrollo integral de terrazas industriales para conjuntos residenciales del sector petrolero, incluyendo movimiento de tierra, deforestación y preparación de suelos de alta carga.',
-                        services: [
-                            'Deforestación técnica de terrenos',
-                            'Movimiento de tierra a gran escala',
-                            'Construcción de terrazas industriales',
-                            'Nivelación y compactación de suelos',
-                            'Preparación de fundaciones para instalaciones pesadas',
-                        ],
-                        scope: 'Puerto Ordaz, Edo. Bolívar',
-                        duration: 'Proyecto continuo',
-                    },
-                },
-                {
-                    client: 'CVG',
-                    title: 'Infraestructura Urbana',
-                    desc: 'Construcción de miradores turísticos y caminerías de concreto en el emblemático Parque Cachamay.',
-                    logo: 'assets/img/cvg.png',
-                    modal: {
-                        title: 'CVG',
-                        subtitle: 'Infraestructura Pública',
-                        description:
-                            'Construcción de miradores turísticos y caminerías de concreto en el emblemático Parque Cachamay, uno de los parques naturales más importantes de Venezuela.',
-                        services: [
-                            'Construcción de miradores turísticos',
-                            'Caminerías de concreto armado',
-                            'Instalaciones eléctricas para iluminación vial',
-                            'Sistemas de aguas pluviales',
-                            'Acabados arquitectónicos',
-                        ],
-                        scope: 'Parque Cachamay, Puerto Ordaz',
-                        duration: '2018',
-                    },
-                },
             ],
-            projects_oilgas_title: 'Confianza de Líderes del Sector Energético',
+            projects_oilgas_title: 'Proyectos Industriales y Energéticos',
             projects_oilgas_subtitle:
-                'Proveedores certificados de las principales empresas del Oil & Gas',
+                'Capacidad técnica comprobada en plantas farmacéuticas, siderúrgicas, mineras y petroleras',
             projects_oilgas: [
                 {
-                    client: 'Baker Hughes',
-                    desc: 'Instalaciones de campamentos',
-                    img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=400',
+                    client: 'Laboratorios PlusAndex',
+                    desc: 'Planta de agua helada y climatización farmacéutica',
+                    img: 'assets/img/projects/plusandex/plusandex-fachada.webp',
                     modal: {
-                        title: 'BAKER HUGHES',
-                        subtitle: 'Campamentos y Facilidades Industriales',
+                        title: 'LABORATORIOS PLUSANDEX',
+                        subtitle: 'Climatización Farmacéutica & Chillers',
                         services: [
-                            'Construcción de campamentos',
-                            'Instalaciones eléctricas',
-                            'Sistemas sanitarios',
-                            'Aire acondicionado',
-                            'Acabados industriales',
+                            'Sistemas de agua helada (Chillers)',
+                            'Climatización para salas limpias',
+                            'Tableros de control y fuerza ABB',
+                            'Aislamiento térmico elastomérico',
+                            'Manifolds y bombas centrífugas',
                         ],
                         description:
-                            'Instalación completa de campamentos para personal técnico con todas las especificaciones requeridas por Baker Hughes para operaciones en el sector petrolero.',
+                            'Montaje de sistema central de agua helada y adecuación ambiental para la planta farmacéutica PlusAndex en El Vigía, Mérida.',
                     },
                 },
                 {
-                    client: 'Schlumberger',
-                    desc: 'Obras civiles y eléctricas',
-                    img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=400',
+                    client: 'CVG Refractarios',
+                    desc: 'Tableros de variadores VFD 95 kW y pruebas a motores',
+                    img: 'assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
                     modal: {
-                        title: 'SCHLUMBERGER',
-                        subtitle: 'Infraestructura y Sistemas Eléctricos',
+                        title: 'CVG REFRACTARIOS',
+                        subtitle:
+                            'Variación de Frecuencia y Potencia Industrial',
                         services: [
-                            'Obra civil industrial',
-                            'Instalaciones eléctricas AT/MT',
-                            'Subestaciones',
-                            'Sistemas de puesta a tierra',
-                            'Iluminación industrial',
+                            'Tableros VFD de 95 kW',
+                            'Pruebas de megado y aislamiento',
+                            'Cableado de motores pesados',
+                            'Protecciones de potencia',
+                            'Comisionamiento y arranque',
                         ],
                         description:
-                            'Provisión de servicios de ingeniería civil y electromecánica para operaciones de Schlumberger en Venezuela, cumpliendo con los más altos estándares de la industria.',
+                            'Ingeniería y montaje de tableros de variadores de frecuencia de 95 kW y protocolos de aislamiento estático para motores de procesos continuos.',
                     },
                 },
                 {
-                    client: 'Halliburton',
-                    desc: 'Instalaciones electromecánicas',
-                    img: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&q=80&w=400',
+                    client: 'CVG Ferrominera',
+                    desc: 'Protecciones 13.8kV/4.16kV y tolvas Hardox 500',
+                    img: 'assets/img/projects/plusandex/plusandex-equipos.webp',
                     modal: {
-                        title: 'HALLIBURTON',
-                        subtitle: 'Soluciones Electromecánicas Integrales',
+                        title: 'CVG FERROMINERA ORINOCO',
+                        subtitle: 'Planta de Pellas - Protecciones & Desgaste',
                         services: [
-                            'Acometidas eléctricas',
-                            'Tableros de distribución',
-                            'CCMs',
-                            'Automatización',
-                            'PLC y SCADA',
+                            'Relés Siemens Siprotec 7SJ80',
+                            'Estudio de selectividad y coordinación',
+                            'Planchas antidesgaste Hardox 500',
+                            'Metalmecánica pesada para tolvas',
+                            'Celdas de media tensión',
                         ],
                         description:
-                            'Implementación de sistemas electromecánicos completos para instalaciones de Halliburton, incluyendo distribución de potencia y sistemas de control.',
+                            'Ajuste de coordinación de protecciones eléctricas en 13.8 kV / 4.16 kV y suministro de piezas antidesgaste en acero especial para la Planta de Pellas.',
                     },
                 },
                 {
-                    client: 'Pluspetrol',
-                    desc: 'Campamentos industriales',
-                    img: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&q=80&w=400',
+                    client: 'PDVSA - CTR',
+                    desc: 'Subestación 34.5 kV y Centros de Control (CCM)',
+                    img: 'assets/img/pdvsa.jpg',
                     modal: {
-                        title: 'PLUSPETROL',
-                        subtitle: 'Campamentos y Facilidades Operativas',
+                        title: 'PDVSA - CENTRO DE TRANSFERENCIA',
+                        subtitle: 'Facilidades Eléctricas de Potencia',
                         services: [
-                            'Construcción modular',
-                            'Instalaciones sanitarias',
-                            'Sistemas eléctricos',
-                            'HVAC',
-                            'Generadores y UPS',
+                            'Subestación eléctrica de 34.5 kV',
+                            'Centros de Control de Motores (CCM 480V)',
+                            'Acometidas de media tensión',
+                            'Mallas de puesta a tierra',
+                            'Alumbrado industrial a prueba de explosión',
                         ],
                         description:
-                            'Desarrollo integral de campamentos industriales para el personal de Pluspetrol, con todas las comodidades y sistemas de seguridad requeridos.',
+                            'Construcción e integración de facilidades eléctricas de alta y media tensión para el manejo de crudo y operaciones petroleras.',
                     },
                 },
                 {
-                    client: 'CLARO',
-                    desc: 'Centro de Operaciones',
-                    img: 'https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&q=80&w=400',
+                    client: 'RELANSA',
+                    desc: 'Sistema VFD 150 HP y automatización de procesos',
+                    img: 'assets/img/projects/plusandex/plusandex-tablero.webp',
                     modal: {
-                        title: 'CLARO VENEZUELA',
-                        subtitle: 'Centros de Telecomunicaciones',
+                        title: 'RELANSA',
+                        subtitle: 'Automatización y Fuerza Motriz',
                         services: [
-                            'Obra civil',
-                            'Instalaciones eléctricas',
-                            'Aire acondicionado',
-                            'Sistemas contra incendios',
-                            'Acabados de oficina',
+                            'Variador de frecuencia VFD 150 HP',
+                            'Automatización de procesos',
+                            'Tableros de maniobra y control',
+                            'Optimización energética',
+                            'Supervisión y control',
                         ],
                         description:
-                            'Remodelación y construcción de Centro de Operaciones de CLARO con estándares corporativos y capacidad para equipos de telecomunicaciones.',
+                            'Modernización del sistema de accionamiento con variador de frecuencia de 150 HP para procesos continuos de recuperación.',
                     },
                 },
                 {
-                    client: 'Roraima Inn',
-                    desc: 'Hotel completo',
-                    img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=400',
+                    client: 'Hotel Roraima Inn',
+                    desc: 'Remodelación integral y adecuación electromecánica',
+                    img: 'assets/img/roraima in.jpg',
                     modal: {
                         title: 'RORAIMA INN',
-                        subtitle: 'Proyecto Hotelería Integral',
+                        subtitle: 'Proyecto Hotelero Integral',
                         services: [
-                            'Construcción completa',
+                            'Acabados arquitectónicos y Drywall',
                             'Instalaciones electromecánicas',
-                            'Aire acondicionado',
-                            'Acabados de lujo',
-                            'Mampostería y Drywall',
+                            'Climatización central',
+                            'Iluminación especializada',
+                            'Sistemas hidroneumáticos y sanitarios',
                         ],
                         description:
-                            'Construcción y equipamiento completo del Hotel Roraima Inn, incluyendo todas las especialidades de ingeniería civil y electromecánica.',
+                            'Rehabilitación y acondicionamiento integral de instalaciones hoteleras con estándares de alto confort y confiabilidad.',
                     },
                 },
             ],
@@ -500,8 +564,8 @@ export default function Welcome() {
             services: [
                 {
                     id: 'civil',
-                    title: 'Civil Engineering & Remodeling',
-                    desc: 'Comprehensive remodeling, black and white work. Commercial, industrial and residential construction. Sanitary installations, fire systems and air conditioning.',
+                    title: 'Civil Engineering & Industrial Remodeling',
+                    desc: 'Comprehensive remodeling, commercial, industrial and residential infrastructure. NFPA-compliant fire protection, sanitary networks, and plant revamping.',
                     modal: {
                         title: 'CIVIL ENGINEERING & ARCHITECTURE',
                         subtitle: 'High-Level Infrastructure & Finishes',
@@ -509,42 +573,41 @@ export default function Welcome() {
                             'We transform critical spaces into functional and aesthetic environments under international standards.',
                         gallery: [
                             {
-                                src: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=800',
-                                label: 'Industrial Construction',
+                                src: 'assets/img/roraima in.jpg',
+                                label: 'Corporate & Hospitality Remodeling',
                             },
                             {
-                                src: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800',
-                                label: 'Corporate Architecture',
+                                src: 'assets/img/pdvsa.jpg',
+                                label: 'Industrial Infrastructure',
                             },
                         ],
                         sections: [
                             {
-                                title: 'Construction and Remodeling',
+                                title: 'Industrial Facility Remodeling',
                                 items: [
-                                    'Comprehensive remodeling of shopping and residential centers',
-                                    'Infrastructure execution for the healthcare sector (Clinics and Hospitals)',
-                                    'Construction of industrial operational bases for the oil sector',
-                                    'Masonry, Drywall and luxury finishes for hotels (Roraima Inn Case)',
-                                    'Sanitary installations and architectural lighting systems',
+                                    'Comprehensive remodeling of industrial, commercial, and corporate facilities',
+                                    'Sanitary and cleanroom infrastructure for high-hygiene requirements',
+                                    'Construction and revamp of industrial operating bases for the oil sector',
+                                    'Structural masonry, technical drywall, and heavy-duty floor finishes',
+                                    'Sanitary networks, storm drainage, and architectural lighting',
                                 ],
                             },
                             {
-                                title: 'Project Management',
+                                title: 'Project Management & Supervision',
                                 items: [
-                                    'Conceptual and detailed architectural design',
-                                    'Metric computations and estimated budgets for bids',
-                                    'Construction supervision with expert resident engineers',
-                                    'Compliance with COVENIN and ISO 9001:2015',
+                                    'Conceptual, basic, and detailed engineering design',
+                                    'Precision quantity surveying and estimated budgets for tenders',
+                                    'On-site resident engineering with rigorous QA/QC and HSE enforcement',
+                                    'Strict compliance with COVENIN and ISO 9001:2015 standards',
                                 ],
                             },
                             {
                                 title: 'Specialized Installations',
                                 items: [
-                                    'Sanitary systems (cold/hot water and sewage)',
-                                    'Fire protection systems (NFPA)',
-                                    'Air conditioning (Ducted, Split and Central)',
-                                    'Masonry, Drywall and suspended ceilings',
-                                    'Architectural lighting',
+                                    'Industrial fluid networks (cold/hot water, industrial effluent drainage)',
+                                    'Passive and active fire protection systems (NFPA compliance)',
+                                    'Acoustic ceilings, drywalls, and high-traffic epoxy flooring',
+                                    'Industrial LED illumination and emergency power lighting',
                                 ],
                             },
                         ],
@@ -553,7 +616,7 @@ export default function Welcome() {
                 {
                     id: 'vialidad',
                     title: 'Roads & Earthworks',
-                    desc: 'Land preparation, terrace construction, deforestation, and major maintenance of industrial and oil roads.',
+                    desc: 'Site preparation, terrace construction for energy complexes, technical deforestation, and major industrial road maintenance.',
                     modal: {
                         title: 'ROADS & EARTHWORKS',
                         subtitle: 'Logistics and Heavy Machinery',
@@ -561,31 +624,31 @@ export default function Welcome() {
                             'Solidity from the ground up: Land preparation for national energy development.',
                         gallery: [
                             {
-                                src: 'https://images.unsplash.com/photo-1533073526757-2c8ca1df9f1c?auto=format&fit=crop&q=80&w=800',
-                                label: 'Terrace Development',
+                                src: 'assets/img/pdvsa.jpg',
+                                label: 'Industrial Terraces Development',
                             },
                             {
-                                src: 'https://images.unsplash.com/photo-1533073526757-2c8ca1df9f1c?auto=format&fit=crop&q=80&w=800',
-                                label: 'Heavy Machinery',
+                                src: 'assets/img/Ingeobras-5.png',
+                                label: 'Heavy Machinery & Earthmoving',
                             },
                         ],
                         sections: [
                             {
                                 title: 'Specialized Earthmoving',
                                 items: [
-                                    'Deforestation and technical cleaning of industrial land',
-                                    'Construction of terraces for industrial residential complexes (PDVSA Case)',
-                                    'Leveling, compaction and preparation of high-load soils',
-                                    'Massive excavations and transport of aggregates',
+                                    'Technical land clearing and deforestation for industrial sites',
+                                    'Terrace grading and leveling for operational facilities (PDVSA Case)',
+                                    'Soil compaction, stabilization, and high-load foundation grading',
+                                    'Mass excavations, slope protection, and aggregate hauling logistics',
                                 ],
                             },
                             {
-                                title: 'Road Infrastructure',
+                                title: 'Road Infrastructure & Drainage',
                                 items: [
-                                    'Construction and rehabilitation of industrial and oil roads',
-                                    'Major maintenance of strategic road networks',
-                                    'Construction of concrete walkways and viewpoints (Cachamay Park Case)',
-                                    'Pluvial water canalization and road drainage',
+                                    'Construction and rehabilitation of industrial and oilfield access roads',
+                                    'Major asphalt maintenance, grading, and pothole repair on strategic routes',
+                                    'Reinforced concrete pedestrian pathways and viewpoints (Cachamay Park Case)',
+                                    'Pluvial runoff canalization, box culverts, and hydraulic drainage works',
                                 ],
                             },
                         ],
@@ -593,52 +656,58 @@ export default function Welcome() {
                 },
                 {
                     id: 'electromechanical',
-                    title: 'Electromechanical Engineering',
-                    desc: 'AT/MT feeders, substations and MCCs. Industrial automation with PLC and SCADA. Grounding, lightning protection and certified industrial lighting.',
+                    title: 'Electromechanics, Power & Critical HVAC',
+                    desc: 'Chilled water plants (Chillers) for pharmaceutical industry and cleanrooms. Substations up to 34.5 kV, Motor Control Centers (MCC), variable frequency drives (VFD) and automation.',
                     modal: {
-                        title: 'ELECTROMECHANICAL ENGINEERING',
-                        subtitle: 'INGEOBRAS C.A. - Critical Projects Division',
+                        title: 'ELECTROMECHANICAL & CLIMATE ENGINEERING',
+                        subtitle:
+                            'INGEOBRAS C.A. - Critical Projects & Energy Division',
                         tagline:
-                            'Engineering, Procurement, and Construction excellence for the Energy Sector.',
+                            'Excellence in Power Systems, Automation, and Precision Climate Control.',
                         gallery: [
                             {
-                                src: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800',
-                                label: 'Power Systems',
+                                src: 'assets/img/projects/plusandex/plusandex-chiller.webp',
+                                label: 'Chilled Water Systems & Chillers',
                             },
                             {
-                                src: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&q=80&w=800',
-                                label: 'Electrical Transmission',
+                                src: 'assets/img/projects/plusandex/plusandex-tablero.webp',
+                                label: 'ABB Control & Power Switchgear',
+                            },
+                            {
+                                src: 'assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
+                                label: '95 kW Variable Frequency Drives (VFD)',
+                            },
+                            {
+                                src: 'assets/img/projects/plusandex/plusandex-laboratorio.webp',
+                                label: 'Cleanrooms & Quality Control Labs',
                             },
                         ],
                         sections: [
                             {
-                                title: 'Engineering and Procurement',
+                                title: 'Industrial HVAC & Cleanrooms',
                                 items: [
-                                    'Design of High and Medium Voltage Electrical Feeders',
-                                    'Industrial HVAC Systems and Load Centers (MCC)',
-                                    'Automation, SCADA and Telemetry',
-                                    'ETAP Simulations (Short Circuit and Selectivity)',
-                                    'Certified AutoCAD drawings and dynamic load tables',
+                                    'Chilled water generation and distribution loops (Chillers) with pumping manifolds',
+                                    'Precision climate control for cleanrooms and physicochemical quality laboratories (GMP)',
+                                    'Elastomeric thermal insulation for chilled water piping and psychrometric balancing',
+                                    'High-efficiency HEPA air filtration and differential pressure management',
                                 ],
                             },
                             {
-                                title: 'Safety and Standards',
+                                title: 'Power Systems, Substations & Distribution',
                                 items: [
-                                    'Strict compliance with NFPA 70E standard',
-                                    'Alignment with the National Electric Code',
-                                    'Critical backup installations (UPS and Generators)',
-                                    'Energy Audits and Thermography',
+                                    'Design and erection of electrical substations up to 34.5 kV (CTR PDVSA Case)',
+                                    'Motor Control Centers (MCC 480V) and motive power distribution',
+                                    'Electrical protection coordination and calibration in MV (Siemens 7SJ80 Relays - Pellet Plant)',
+                                    'Static insulation and megger testing for heavy industrial motors',
                                 ],
                             },
                             {
-                                title: 'Industrial Automation',
+                                title: 'Industrial Automation & Variable Speed Drives',
                                 items: [
-                                    'PLC and SCADA Systems',
-                                    'Variable Frequency Drives (VFD)',
-                                    'Main breakers, transfer and synchronization',
-                                    'MCCs (Motor Control Centers)',
-                                    'Grounding and lightning protection',
-                                    'Road, industrial and architectural lighting',
+                                    'Integration of high-power variable frequency drives (VFD 95 kW Refractarios / 150 HP Relansa)',
+                                    'Autonomous control systems with programmable logic controllers (PLC) and SCADA supervision',
+                                    'Industrial control panels with ABB thermal-magnetic protection and magnetic contactors',
+                                    'Grounding grids (SPT), lightning protection, and certified industrial lighting',
                                 ],
                             },
                         ],
@@ -664,179 +733,239 @@ export default function Welcome() {
             projects_title: 'Flagship Projects',
             projects: [
                 {
+                    client: 'Laboratorios PlusAndex',
+                    title: 'Critical HVAC & Chilled Water Plant',
+                    desc: 'Engineering and assembly of centralized chilled water system (Chillers), insulated distribution loops, pumping manifold, and precision climate control for pharmaceutical cleanrooms in El Vigía, Mérida.',
+                    logo: 'assets/img/projects/plusandex/plusandex-fachada.webp',
+                    image: 'assets/img/projects/plusandex/plusandex-chiller.webp',
+                    modal: {
+                        title: 'LABORATORIOS PLUSANDEX',
+                        subtitle:
+                            'Pharmaceutical Engineering & Critical HVAC',
+                        description:
+                            'Comprehensive engineering and installation of the central chilled water plant and thermal distribution system for laboratories and production areas at Laboratorios PlusAndex in El Vigía, Mérida State. The scope included main chilled water headers with elastomeric thermal insulation, high-pressure centrifugal pumping manifold, psychrometric instrumentation, and dedicated ABB motor control switchgear.',
+                        services: [
+                            'Engineering and assembly of chilled water loop (Chillers)',
+                            'High-pressure pumping manifold with glycerin gauges',
+                            'Elastomeric thermal insulation for HVAC piping networks',
+                            'Upgrading of Physicochemical Quality Labs & Cleanrooms (GMP)',
+                            'ABB motor control and power distribution panelboards',
+                            'Hydrostatic pressure testing and psychrometric flow balancing',
+                        ],
+                        scope: 'El Vigía, Merida State',
+                        duration: 'August 2026',
+                        gallery: [
+                            {
+                                src: 'assets/img/projects/plusandex/plusandex-chiller.webp',
+                                label: 'Chilled Water Loops & Insulation',
+                            },
+                            {
+                                src: 'assets/img/projects/plusandex/plusandex-laboratorio.webp',
+                                label: 'Physicochemical Cleanroom & QA Lab',
+                            },
+                            {
+                                src: 'assets/img/projects/plusandex/plusandex-tablero.webp',
+                                label: 'ABB Power & Control Switchgear',
+                            },
+                            {
+                                src: 'assets/img/projects/plusandex/plusandex-bombeo.webp',
+                                label: 'Pumping Manifold & Instrumentation',
+                            },
+                        ],
+                    },
+                },
+                {
+                    client: 'CVG Ferrominera & Refractarios',
+                    title: 'MV Protections & 95 kW VFD Drives',
+                    desc: 'Electrical protection selectivity studies for 13.8kV/4.16kV at Pellet Plant, Hardox 500 wear plates chutes, and 95 kW VFD drive panels at CVG Refractarios.',
+                    logo: 'assets/img/cvg.png',
+                    image: 'assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
+                    modal: {
+                        title: 'CVG FERROMINERA & REFRACTARIOS',
+                        subtitle:
+                            'Heavy Industrial Power & Mechanical Engineering',
+                        description:
+                            'Execution of mission-critical projects for Guayana heavy industry: protection coordination with Siemens Siprotec 7SJ80 relays in 13.8 kV / 4.16 kV switchgears at Pellet Plant, fabrication of wear-resistant chutes with Hardox 500 steel plates, and power drive panels engineering with 95 kW VFDs and static motor insulation tests for CVG Refractarios.',
+                        services: [
+                            'Electrical protection coordination in 13.8 kV and 4.16 kV',
+                            'Parameterization and testing of Siemens Siprotec 7SJ80 relays',
+                            'Fabrication of wear transfer chutes with Hardox 500 steel',
+                            'Engineering, assembly, and wiring of 95 kW VFD switchboards',
+                            'Static insulation and megger testing protocol for motors',
+                        ],
+                        scope: 'Puerto Ordaz, Bolivar State',
+                        duration: '2025 - 2026',
+                        gallery: [
+                            {
+                                src: 'assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
+                                label: '95 kW VFD Panels Assembly',
+                            },
+                            {
+                                src: 'assets/img/projects/refractarios/refractarios-motores.webp',
+                                label: 'Heavy Motor Power Wiring',
+                            },
+                            {
+                                src: 'assets/img/projects/refractarios/refractarios-megado.webp',
+                                label: 'Static Insulation & Megger Tests',
+                            },
+                        ],
+                    },
+                },
+                {
+                    client: 'PDVSA',
+                    title: '34.5 kV Substation & Industrial Terraces',
+                    desc: 'Electrical facilities at the Solids Transfer Center (CTR) with 34.5 kV substation, 480V MCCs, technical deforestation, and large-scale industrial terraces.',
+                    logo: 'assets/img/pdvsa.jpg',
+                    image: 'assets/img/pdvsa.jpg',
+                    modal: {
+                        title: 'PDVSA',
+                        subtitle: 'Oil Infrastructure & Substations',
+                        description:
+                            'Comprehensive development of high and medium voltage electrical infrastructure at the Transfer Center (CTR), including 34.5 kV substation, 480V Motor Control Centers (MCC), power transformers, as well as large-scale land clearing and terrace grading for oil facilities.',
+                        services: [
+                            '34.5 kV electrical substation and power transformers',
+                            'Motor Control Centers (MCC 480V)',
+                            'Technical deforestation and large-scale earthworks',
+                            'Leveling and compaction of high-load terraces',
+                            'Grounding grids (SPT) and surge protection systems',
+                        ],
+                        scope: 'Orinoco Oil Belt / Puerto Ordaz',
+                        duration: 'Ongoing Project',
+                    },
+                },
+                {
                     client: 'CANTV',
-                    title: 'Network Maintenance',
-                    desc: 'Scheduled and unscheduled major maintenance of copper networks and national Fiber Optic deployment.',
+                    title: 'Network Maintenance & Power Backup',
+                    desc: 'Scheduled and unscheduled major maintenance of transmission networks, uninterruptible power systems (UPS and diesel generators), and national infrastructure.',
                     logo: 'assets/img/Cantv_logo.png',
                     modal: {
                         title: 'CANTV',
-                        subtitle: 'National Telecommunications',
+                        subtitle: 'Telecommunications & Critical Power',
                         description:
-                            "Scheduled and unscheduled major maintenance of copper networks and national Fiber Optic deployment, guaranteeing the country's connectivity.",
+                            'Major maintenance and electrical retrofitting of telecom central offices nationwide, including power feeders, uninterruptible power supply systems (UPS and generator sets), and transmission networks deployment.',
                         services: [
-                            'Electrical feeders for telephone exchanges',
-                            'Distribution installations',
-                            'Uninterruptible power systems',
-                            'Copper network maintenance',
-                            'Fiber optic deployment',
+                            'Electrical power feeders for telecom central offices',
+                            'Uninterruptible backup systems (UPS & Generator Sets)',
+                            'Power distribution panels and automatic transfer switches',
+                            'Transmission networks major overhaul',
+                            'Fiber optic trenching and conduit deployment',
                         ],
                         scope: 'National',
                         duration: 'Since 2011',
                     },
                 },
-                {
-                    client: 'PDVSA',
-                    title: 'Terrace Development',
-                    desc: 'Deforestation, earthworks, and terrace construction for industrial residential complexes in Puerto Ordaz.',
-                    logo: 'assets/img/pdvsa.jpg',
-                    modal: {
-                        title: 'PDVSA',
-                        subtitle: 'Industrial Infrastructure',
-                        description:
-                            'Comprehensive terrace development for oil sector residential complexes, including earthworks, deforestation and high-load soil preparation.',
-                        services: [
-                            'Technical land clearing',
-                            'Large-scale earthmoving',
-                            'Industrial terrace construction',
-                            'Soil leveling and compaction',
-                            'Heavy equipment foundations preparation',
-                        ],
-                        scope: 'Puerto Ordaz, Bolivar State',
-                        duration: 'Ongoing Project',
-                    },
-                },
-                {
-                    client: 'CVG',
-                    title: 'Urban Infrastructure',
-                    desc: 'Construction of tourist viewpoints and concrete walkways at Cachamay Park.',
-                    logo: 'assets/img/cvg.png',
-                    modal: {
-                        title: 'CVG',
-                        subtitle: 'Public Infrastructure',
-                        description:
-                            "Construction of tourist viewpoints and concrete walkways at Cachamay Park, one of Venezuela's most important natural parks.",
-                        services: [
-                            'Tourist viewpoint construction',
-                            'Reinforced concrete walkways',
-                            'Road lighting electrical installations',
-                            'Storm water systems',
-                            'Architectural finishes',
-                        ],
-                        scope: 'Cachamay Park, Puerto Ordaz',
-                        duration: '2018',
-                    },
-                },
             ],
-            projects_oilgas_title: 'Trusted by Energy Sector Leaders',
+            projects_oilgas_title: 'Industrial & Energy Projects',
             projects_oilgas_subtitle:
-                'Certified providers for major Oil & Gas companies',
+                'Proven track record across pharmaceutical, steel, mining, and oil & gas facilities',
             projects_oilgas: [
                 {
-                    client: 'Baker Hughes',
-                    desc: 'Camp installations',
-                    img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=400',
+                    client: 'Laboratorios PlusAndex',
+                    desc: 'Chilled water plant and pharmaceutical HVAC',
+                    img: 'assets/img/projects/plusandex/plusandex-fachada.webp',
                     modal: {
-                        title: 'BAKER HUGHES',
-                        subtitle: 'Camps and Industrial Facilities',
+                        title: 'LABORATORIOS PLUSANDEX',
+                        subtitle: 'Pharmaceutical HVAC & Chillers',
                         services: [
-                            'Camp construction',
-                            'Electrical installations',
-                            'Sanitary systems',
-                            'Air conditioning',
-                            'Industrial finishes',
+                            'Chilled water systems (Chillers)',
+                            'Cleanrooms climate conditioning',
+                            'ABB power and control switchgear',
+                            'Elastomeric insulation networks',
+                            'Pumping manifolds and centrifugal pumps',
                         ],
                         description:
-                            'Complete camp installation for technical personnel with all specifications required by Baker Hughes for oil operations.',
+                            'Assembly of central chilled water system and environmental control for PlusAndex pharmaceutical plant in El Vigía, Mérida.',
                     },
                 },
                 {
-                    client: 'Schlumberger',
-                    desc: 'Civil and electrical works',
-                    img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=400',
+                    client: 'CVG Refractarios',
+                    desc: '95 kW VFD drive panels and motor testing',
+                    img: 'assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
                     modal: {
-                        title: 'SCHLUMBERGER',
-                        subtitle: 'Infrastructure and Electrical Systems',
+                        title: 'CVG REFRACTARIOS',
+                        subtitle:
+                            'Variable Frequency Drives & Industrial Power',
                         services: [
-                            'Industrial civil work',
-                            'AT/MT electrical installations',
-                            'Substations',
-                            'Grounding systems',
-                            'Industrial lighting',
+                            '95 kW VFD drive panels',
+                            'Static insulation & megger tests',
+                            'Heavy motor power wiring',
+                            'Power protection coordination',
+                            'Commissioning and startup',
                         ],
                         description:
-                            'Provision of civil and electromechanical engineering services for Schlumberger operations in Venezuela, meeting the highest industry standards.',
+                            'Engineering and assembly of 95 kW variable frequency drive panels and static insulation protocols for process motors.',
                     },
                 },
                 {
-                    client: 'Halliburton',
-                    desc: 'Electromechanical installations',
-                    img: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&q=80&w=400',
+                    client: 'CVG Ferrominera',
+                    desc: '13.8kV/4.16kV protections and Hardox 500 chutes',
+                    img: 'assets/img/projects/plusandex/plusandex-equipos.webp',
                     modal: {
-                        title: 'HALLIBURTON',
-                        subtitle: 'Integrated Electromechanical Solutions',
+                        title: 'CVG FERROMINERA ORINOCO',
+                        subtitle: 'Pellet Plant - Protections & Wear Resistance',
                         services: [
-                            'Electrical feeders',
-                            'Distribution panels',
-                            'MCCs',
-                            'Automation',
-                            'PLC and SCADA',
+                            'Siemens Siprotec 7SJ80 relays',
+                            'Protection coordination & selectivity',
+                            'Hardox 500 wear plates',
+                            'Heavy mechanical chute fabrication',
+                            'Medium voltage switchgear cubicles',
                         ],
                         description:
-                            'Implementation of complete electromechanical systems for Halliburton facilities, including power distribution and control systems.',
+                            'Protection coordination calibration in 13.8 kV / 4.16 kV and wear-resistant steel components fabrication for the Pelletizing Plant.',
                     },
                 },
                 {
-                    client: 'Pluspetrol',
-                    desc: 'Industrial camps',
-                    img: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&q=80&w=400',
+                    client: 'PDVSA - CTR',
+                    desc: '34.5 kV substation and Motor Control Centers (MCC)',
+                    img: 'assets/img/pdvsa.jpg',
                     modal: {
-                        title: 'PLUSPETROL',
-                        subtitle: 'Camps and Operational Facilities',
+                        title: 'PDVSA - SOLIDS TRANSFER CENTER',
+                        subtitle: 'High & Medium Voltage Facilities',
                         services: [
-                            'Modular construction',
-                            'Sanitary installations',
-                            'Electrical systems',
-                            'HVAC',
-                            'Generators and UPS',
+                            '34.5 kV electrical substation',
+                            'Motor Control Centers (MCC 480V)',
+                            'Medium voltage feeder lines',
+                            'Grounding grid networks',
+                            'Explosion-proof industrial illumination',
                         ],
                         description:
-                            'Complete development of industrial camps for Pluspetrol personnel, with all required amenities and security systems.',
+                            'Construction and integration of high and medium voltage electrical infrastructure for crude oil transfer operations.',
                     },
                 },
                 {
-                    client: 'CLARO',
-                    desc: 'Operations Center',
-                    img: 'https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&q=80&w=400',
+                    client: 'RELANSA',
+                    desc: '150 HP VFD system and process automation',
+                    img: 'assets/img/projects/plusandex/plusandex-tablero.webp',
                     modal: {
-                        title: 'CLARO VENEZUELA',
-                        subtitle: 'Telecommunications Centers',
+                        title: 'RELANSA',
+                        subtitle: 'Automation & Motive Power',
                         services: [
-                            'Civil work',
-                            'Electrical installations',
-                            'Air conditioning',
-                            'Fire systems',
-                            'Office finishes',
+                            '150 HP Variable Frequency Drive',
+                            'Process automation engineering',
+                            'Industrial control switchgear',
+                            'Energy optimization',
+                            'Monitoring and supervision',
                         ],
                         description:
-                            'Remodeling and construction of CLARO Operations Center with corporate standards and capacity for telecommunications equipment.',
+                            'Modernization of drive system with 150 HP variable frequency drive for continuous recovery processes.',
                     },
                 },
                 {
-                    client: 'Roraima Inn',
-                    desc: 'Complete hotel',
-                    img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=400',
+                    client: 'Hotel Roraima Inn',
+                    desc: 'Comprehensive remodeling and electromechanical upgrade',
+                    img: 'assets/img/roraima in.jpg',
                     modal: {
                         title: 'RORAIMA INN',
-                        subtitle: 'Complete Hospitality Project',
+                        subtitle: 'Comprehensive Hospitality Project',
                         services: [
-                            'Complete construction',
+                            'Architectural finishes & Drywall',
                             'Electromechanical installations',
-                            'Air conditioning',
-                            'Luxury finishes',
-                            'Masonry and Drywall',
+                            'Central air conditioning systems',
+                            'Specialized lighting design',
+                            'Hydropneumatic and sanitary loops',
                         ],
                         description:
-                            'Complete construction and equipment of Roraima Inn Hotel, including all civil and electromechanical engineering specialties.',
+                            'Turnkey rehabilitation and conditioning of hospitality facilities under rigorous comfort and reliability standards.',
                     },
                 },
             ],
@@ -1519,6 +1648,39 @@ export default function Welcome() {
                                         )}
                                     </div>
                                 </div>
+
+                                {/* Field Gallery */}
+                                {activeProject.modal.gallery &&
+                                    activeProject.modal.gallery.length > 0 && (
+                                        <div className="mt-8 border-t border-slate-100 pt-6">
+                                            <h3 className="mb-4 text-sm font-black tracking-widest text-slate-900 uppercase">
+                                                {lang === 'es'
+                                                    ? 'Evidencia Fotográfica de Obra'
+                                                    : 'Field Photographic Evidence'}
+                                            </h3>
+                                            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                                                {activeProject.modal.gallery.map(
+                                                    (img, i) => (
+                                                        <div
+                                                            key={i}
+                                                            className="group relative aspect-[16/10] overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm"
+                                                        >
+                                                            <img
+                                                                src={img.src}
+                                                                alt={img.label}
+                                                                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                                                            />
+                                                            <div className="absolute inset-0 flex items-end bg-gradient-to-t from-slate-950/80 via-transparent to-transparent p-4">
+                                                                <span className="text-[10px] font-black tracking-widest text-white uppercase">
+                                                                    {img.label}
+                                                                </span>
+                                                            </div>
+                                                        </div>
+                                                    ),
+                                                )}
+                                            </div>
+                                        </div>
+                                    )}
                             </div>
 
                             {/* Footer */}
@@ -2269,7 +2431,7 @@ export default function Welcome() {
                     </div>
 
                     {/* Projects Grid */}
-                    <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
+                    <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
                         {t.projects.map((proj, i) => (
                             <div
                                 key={i}
@@ -2277,52 +2439,88 @@ export default function Welcome() {
                                 className="reveal group cursor-pointer"
                             >
                                 {/* Card */}
-                                <div className="relative h-full overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl">
-                                    {/* Logo Container */}
-                                    <div className="relative flex h-48 items-center justify-center bg-gradient-to-br from-slate-50 to-slate-100 p-8">
-                                        <img
-                                            src={proj.logo}
-                                            alt={proj.client}
-                                            className="max-h-28 max-w-[80%] object-contain transition-transform duration-500 group-hover:scale-110"
-                                        />
-                                        <div className="absolute inset-0 bg-blue-600 opacity-0 transition-opacity duration-500 group-hover:opacity-5"></div>
-                                        {/* Hover Arrow */}
-                                        <div className="absolute top-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 text-white opacity-0 transition-all duration-300 group-hover:opacity-100">
-                                            <svg
-                                                className="h-5 w-5"
-                                                fill="none"
-                                                stroke="currentColor"
-                                                viewBox="0 0 24 24"
-                                            >
-                                                <path
-                                                    strokeLinecap="round"
-                                                    strokeLinejoin="round"
-                                                    strokeWidth="2"
-                                                    d="M17 8l4 4m0 0l-4 4m4-4H3"
-                                                ></path>
-                                            </svg>
+                                <div className="relative flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl">
+                                    {/* Top Image or Logo Container */}
+                                    {proj.image ? (
+                                        <div className="relative h-48 w-full overflow-hidden bg-slate-900">
+                                            <img
+                                                src={proj.image}
+                                                alt={proj.client}
+                                                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                            />
+                                            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
+                                            <div className="absolute top-4 left-4 z-10">
+                                                <span className="rounded-full bg-blue-600/90 px-3 py-1 text-[9px] font-black tracking-widest text-white uppercase shadow-sm backdrop-blur-md">
+                                                    {proj.client}
+                                                </span>
+                                            </div>
+                                            {/* Hover Arrow */}
+                                            <div className="absolute top-4 right-4 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-white/20 text-white opacity-0 backdrop-blur-sm transition-all duration-300 group-hover:opacity-100">
+                                                <svg
+                                                    className="h-4 w-4"
+                                                    fill="none"
+                                                    stroke="currentColor"
+                                                    viewBox="0 0 24 24"
+                                                >
+                                                    <path
+                                                        strokeLinecap="round"
+                                                        strokeLinejoin="round"
+                                                        strokeWidth="2.5"
+                                                        d="M17 8l4 4m0 0l-4 4m4-4H3"
+                                                    ></path>
+                                                </svg>
+                                            </div>
                                         </div>
-                                    </div>
+                                    ) : (
+                                        <div className="relative flex h-48 items-center justify-center bg-gradient-to-br from-slate-50 to-slate-100 p-6">
+                                            <img
+                                                src={proj.logo}
+                                                alt={proj.client}
+                                                className="max-h-24 max-w-[80%] object-contain transition-transform duration-500 group-hover:scale-110"
+                                            />
+                                            <div className="absolute inset-0 bg-blue-600 opacity-0 transition-opacity duration-500 group-hover:opacity-5"></div>
+                                            {/* Hover Arrow */}
+                                            <div className="absolute top-4 right-4 flex h-8 w-8 items-center justify-center rounded-full bg-blue-600 text-white opacity-0 transition-all duration-300 group-hover:opacity-100">
+                                                <svg
+                                                    className="h-4 w-4"
+                                                    fill="none"
+                                                    stroke="currentColor"
+                                                    viewBox="0 0 24 24"
+                                                >
+                                                    <path
+                                                        strokeLinecap="round"
+                                                        strokeLinejoin="round"
+                                                        strokeWidth="2.5"
+                                                        d="M17 8l4 4m0 0l-4 4m4-4H3"
+                                                    ></path>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    )}
 
                                     {/* Content */}
-                                    <div className="p-8">
-                                        <div className="mb-3 inline-block rounded-full bg-blue-50 px-3 py-1 text-[9px] font-black tracking-widest text-blue-600 uppercase">
-                                            {proj.client}
+                                    <div className="flex flex-1 flex-col justify-between p-6">
+                                        <div>
+                                            {!proj.image && (
+                                                <div className="mb-3 inline-block rounded-full bg-blue-50 px-3 py-1 text-[9px] font-black tracking-widest text-blue-600 uppercase">
+                                                    {proj.client}
+                                                </div>
+                                            )}
+                                            <h3 className="mb-2 line-clamp-2 text-base font-black tracking-tight uppercase">
+                                                {proj.title}
+                                            </h3>
+                                            <p className="mb-6 line-clamp-3 text-xs leading-relaxed text-slate-500">
+                                                {proj.desc}
+                                            </p>
                                         </div>
-                                        <h3 className="mb-3 text-xl font-black tracking-tight uppercase">
-                                            {proj.title}
-                                        </h3>
-                                        <p className="mb-6 line-clamp-3 text-sm leading-relaxed text-slate-500">
-                                            {proj.desc}
-                                        </p>
-                                        <div className="flex items-center gap-2 text-sm font-bold text-blue-600">
+                                        <div className="flex items-center gap-2 border-t border-slate-100 pt-3 text-xs font-bold text-blue-600">
                                             <span>
                                                 {lang === 'es'
                                                     ? 'Ver proyecto'
                                                     : 'View project'}
                                             </span>
                                             <svg
-                                                className="h-4 w-4 transition-transform group-hover:translate-x-1"
+                                                className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1"
                                                 fill="none"
                                                 stroke="currentColor"
                                                 viewBox="0 0 24 24"

@@ -34,28 +34,30 @@ describe('services data', () => {
 });
 
 describe('emblematic projects', () => {
-    it('should have 3 projects', () => {
-        expect(emblematicProjects).toHaveLength(3);
+    it('should have 4 projects', () => {
+        expect(emblematicProjects).toHaveLength(4);
     });
 
-    it('should have CANTV, PDVSA, CVG as clients', () => {
+    it('should have PlusAndex, CVG, PDVSA, CANTV as clients', () => {
         const clients = emblematicProjects.map(p => p.client);
-        expect(clients).toContain('CANTV');
+        expect(clients).toContain('Laboratorios PlusAndex');
+        expect(clients).toContain('CVG Ferrominera & Refractarios');
         expect(clients).toContain('PDVSA');
-        expect(clients).toContain('CVG');
+        expect(clients).toContain('CANTV');
     });
 });
 
-describe('oil and gas projects', () => {
+describe('industrial and energy projects', () => {
     it('should have 6 projects', () => {
         expect(oilGasProjects).toHaveLength(6);
     });
 
-    it('should have major oil companies', () => {
+    it('should have major industrial and energy clients', () => {
         const clients = oilGasProjects.map(p => p.client);
-        expect(clients).toContain('Baker Hughes');
-        expect(clients).toContain('Halliburton');
-        expect(clients).toContain('Schlumberger');
+        expect(clients).toContain('Laboratorios PlusAndex');
+        expect(clients).toContain('CVG Refractarios');
+        expect(clients).toContain('CVG Ferrominera');
+        expect(clients).toContain('PDVSA - CTR');
     });
 });
 

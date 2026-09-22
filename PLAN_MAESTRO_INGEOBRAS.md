@@ -728,4 +728,54 @@ tests/
 
 ---
 
-**Última actualización:** Marzo 2026
+### Fase 20: Transformación Estratégica Basada en Evidencia Real de Ingeniería (Septiembre 2026) ✅
+
+**Contexto y Análisis de Evidencia:**
+Tras la inspección profunda de 67 registros fotográficos en alta resolución en Homelab (`/DATA/Gallery/INGEOBRAS/PlusAndex/`) y la documentación técnica de `D:\José Alfredo Boada` (`curva presion chiller.pdf`, `Distribucion de agua helada Tabla.pdf`, dossiers de CVG Refractarios, ferrominera, RELANSA y PDVSA CTR), se constató la verdadera envergadura de Ingeobras en electromecánica pesada y climatización crítica.
+
+**Acciones Ejecutadas:**
+1. **Curaduría y Optimización de Activos Reales:**
+   - Creación de pipeline de optimización WebP para fotos auténticas de obra.
+   - `public/assets/img/projects/plusandex/`:
+     - `plusandex-fachada.webp`: Vista exterior de la planta farmacéutica en El Vigía.
+     - `plusandex-laboratorio.webp`: Personal en sala limpia / laboratorio fisicoquímico con EPP de bioseguridad.
+     - `plusandex-chiller.webp`: Tuberías aisladas de agua helada y manifolds.
+     - `plusandex-tablero.webp`: Tableros electromecánicos de fuerza y control ABB.
+     - `plusandex-bombeo.webp`: Sistema de bombeo centrífugo e instrumentación.
+     - `plusandex-equipos.webp`: Montaje de equipos electromecánicos.
+   - `public/assets/img/projects/refractarios/`:
+     - `refractarios-vfd-tablero.webp`: Fabricación y cableado de tableros VFD de 95 kW.
+     - `refractarios-motores.webp`: Conexión de potencia para motores industriales.
+     - `refractarios-megado.webp`: Protocolo de pruebas estáticas de aislamiento (megado).
+
+2. **Reestructuración de Especialidades y Servicios:**
+   - Elevación de la climatización desde un genérico "aire acondicionado split" a **"Ingeniería Electromecánica, Potencia & Climatización Crítica"**:
+     - Plantas de agua helada (Chillers) para industria farmacéutica y salas limpias (Normas GMP).
+     - Subestaciones eléctricas hasta 34.5 kV y Centros de Control de Motores (CCM 480V).
+     - Variadores de Frecuencia (VFD de 95 kW y 150 HP).
+     - Eliminación de todas las imágenes de stock de Unsplash en servicios.
+
+3. **Reconfiguración de Proyectos Emblemáticos:**
+   - Ampliación de 3 a 4 Proyectos Emblemáticos con grid responsivo y soporte para banners fotográficos de obra:
+     - **Laboratorios PlusAndex:** Climatización Crítica & Planta de Agua Helada.
+     - **CVG Ferrominera & Refractarios:** Protecciones de MT 13.8kV/4.16kV (Siemens 7SJ80), tolvas Hardox 500 y tableros VFD 95 kW.
+     - **PDVSA - CTR:** Subestación 34.5 kV, CCM 480V y terrazas industriales.
+     - **CANTV:** Mantenimiento de redes y respaldo eléctrico ininterrumpido.
+   - Inclusión de galerías fotográficas interactivas en los modales de proyectos.
+
+4. **Sustitución de Tarjetas Oil & Gas por Proyectos Industriales y Energéticos Reales:**
+   - Sustitución de imágenes genéricas de Unsplash por 6 casos reales verificados:
+     1. Laboratorios PlusAndex (Farmacéutica & Chillers)
+     2. CVG Refractarios (VFD 95 kW & Megado)
+     3. CVG Ferrominera Orinoco (Planta de Pellas - Protecciones 13.8kV & Hardox 500)
+     4. PDVSA - CTR (Subestación 34.5 kV & CCM 480V)
+     5. RELANSA (VFD 150 HP & Automatización)
+     6. Hotel Roraima Inn (Remodelación integral y climatización central)
+
+5. **Pruebas y Verificación:**
+   - 25 tests unitarios en Vitest ejecutados y aprobados al 100%.
+   - Compilación de producción con Vite (`npm run build`) validada con éxito.
+
+---
+
+**Última actualización:** 22 de Septiembre de 2026

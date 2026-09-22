@@ -5,6 +5,7 @@ export type EmblematicProjectModal = {
     services: string[];
     scope: string;
     duration: string;
+    gallery?: { src: string; label: string }[];
 };
 
 export type EmblematicProject = {
@@ -12,6 +13,7 @@ export type EmblematicProject = {
     title: string;
     desc: string;
     logo: string;
+    image?: string;
     modal: EmblematicProjectModal;
 };
 
