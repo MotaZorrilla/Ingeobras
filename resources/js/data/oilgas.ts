@@ -4,7 +4,7 @@ export const oilGasProjects: OilGasProject[] = [
     {
         client: 'Laboratorios PlusAndex',
         desc: 'Planta de agua helada y climatización farmacéutica',
-        img: '/assets/img/projects/plusandex/plusandex-fachada.webp',
+        img: 'assets/img/projects/plusandex/plusandex-fachada.webp',
         modal: {
             title: 'LABORATORIOS PLUSANDEX',
             subtitle: 'Climatización Farmacéutica & Chillers',
@@ -21,7 +21,7 @@ export const oilGasProjects: OilGasProject[] = [
     {
         client: 'CVG Refractarios',
         desc: 'Tableros de variadores VFD 95 kW y pruebas a motores',
-        img: '/assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
+        img: 'assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
         modal: {
             title: 'CVG REFRACTARIOS',
             subtitle: 'Variación de Frecuencia y Potencia Industrial',
@@ -38,7 +38,7 @@ export const oilGasProjects: OilGasProject[] = [
     {
         client: 'CVG Ferrominera',
         desc: 'Protecciones 13.8kV/4.16kV y tolvas Hardox 500',
-        img: '/assets/img/projects/plusandex/plusandex-equipos.webp',
+        img: 'assets/img/projects/ferrominera/ferrominera-pellas.webp',
         modal: {
             title: 'CVG FERROMINERA ORINOCO',
             subtitle: 'Planta de Pellas - Protecciones & Desgaste',
@@ -55,7 +55,7 @@ export const oilGasProjects: OilGasProject[] = [
     {
         client: 'PDVSA - CTR',
         desc: 'Subestación 34.5 kV y Centros de Control (CCM)',
-        img: '/assets/img/pdvsa.jpg',
+        img: 'assets/img/pdvsa.jpg',
         modal: {
             title: 'PDVSA - CENTRO DE TRANSFERENCIA',
             subtitle: 'Facilidades Eléctricas de Potencia',
@@ -71,25 +71,25 @@ export const oilGasProjects: OilGasProject[] = [
     },
     {
         client: 'RELANSA',
-        desc: 'Sistema VFD 150 HP y automatización de procesos',
-        img: '/assets/img/projects/plusandex/plusandex-tablero.webp',
+        desc: 'Acometidas de fuerza e integración VFD en molinos',
+        img: 'assets/img/projects/relansa/relansa-vfd.webp',
         modal: {
             title: 'RELANSA',
-            subtitle: 'Automatización y Fuerza Motriz',
+            subtitle: 'Acometidas de Fuerza & Variadores VFD',
             services: [
-                'Variador de frecuencia VFD 150 HP',
-                'Automatización de procesos',
-                'Tableros de maniobra y control',
-                'Optimización energética',
-                'Supervisión y control',
+                'Integración VFD molino de bolas',
+                'Adecuación para molinos vibratorios 1 y 2',
+                'Acometidas eléctricas de fuerza',
+                'Seccionadores ABB OT250E03P',
+                'Canalizaciones en tubería conduit',
             ],
-            description: 'Modernización del sistema de accionamiento con variador de frecuencia de 150 HP para procesos continuos de recuperación.',
+            description: 'Adecuación, tendido de acometidas eléctricas de fuerza e integración de variadores de frecuencia (VFD) para molino de bolas y molinos vibratorios.',
         },
     },
     {
         client: 'Hotel Roraima Inn',
         desc: 'Remodelación integral y adecuación electromecánica',
-        img: '/assets/img/roraima in.jpg',
+        img: 'assets/img/roraima in.jpg',
         modal: {
             title: 'RORAIMA INN',
             subtitle: 'Proyecto Hotelero Integral',

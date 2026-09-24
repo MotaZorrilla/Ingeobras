@@ -1,5 +1,6 @@
 import { Head, Link, useForm } from '@inertiajs/react';
 import { useState, useEffect, useRef } from 'react';
+import { getAsset } from '@/lib/utils';
 
 export default function Welcome() {
     const [lang, setLang] = useState('es');
@@ -314,6 +315,10 @@ export default function Welcome() {
                                 label: 'Tableros VFD de 95 kW',
                             },
                             {
+                                src: 'assets/img/projects/ferrominera/ferrominera-pellas.webp',
+                                label: 'Planta de Pellas - Inspección Técnica',
+                            },
+                            {
                                 src: 'assets/img/projects/refractarios/refractarios-motores.webp',
                                 label: 'Conexión y Cableado de Motores',
                             },
@@ -412,7 +417,7 @@ export default function Welcome() {
                 {
                     client: 'CVG Ferrominera',
                     desc: 'Protecciones 13.8kV/4.16kV y tolvas Hardox 500',
-                    img: 'assets/img/projects/plusandex/plusandex-equipos.webp',
+                    img: 'assets/img/projects/ferrominera/ferrominera-pellas.webp',
                     modal: {
                         title: 'CVG FERROMINERA ORINOCO',
                         subtitle: 'Planta de Pellas - Protecciones & Desgaste',
@@ -447,20 +452,20 @@ export default function Welcome() {
                 },
                 {
                     client: 'RELANSA',
-                    desc: 'Sistema VFD 150 HP y automatización de procesos',
-                    img: 'assets/img/projects/plusandex/plusandex-tablero.webp',
+                    desc: 'Acometidas de fuerza e integración VFD en molinos',
+                    img: 'assets/img/projects/relansa/relansa-vfd.webp',
                     modal: {
                         title: 'RELANSA',
-                        subtitle: 'Automatización y Fuerza Motriz',
+                        subtitle: 'Acometidas de Fuerza & Variadores VFD',
                         services: [
-                            'Variador de frecuencia VFD 150 HP',
-                            'Automatización de procesos',
-                            'Tableros de maniobra y control',
-                            'Optimización energética',
-                            'Supervisión y control',
+                            'Integración VFD molino de bolas',
+                            'Adecuación para molinos vibratorios 1 y 2',
+                            'Acometidas eléctricas de fuerza',
+                            'Seccionadores ABB OT250E03P',
+                            'Canalizaciones en tubería conduit',
                         ],
                         description:
-                            'Modernización del sistema de accionamiento con variador de frecuencia de 150 HP para procesos continuos de recuperación.',
+                            'Adecuación, tendido de acometidas eléctricas de fuerza e integración de variadores de frecuencia (VFD) para molino de bolas y molinos vibratorios.',
                     },
                 },
                 {
@@ -801,6 +806,10 @@ export default function Welcome() {
                                 label: '95 kW VFD Panels Assembly',
                             },
                             {
+                                src: 'assets/img/projects/ferrominera/ferrominera-pellas.webp',
+                                label: 'Pellet Plant - Technical Field Inspection',
+                            },
+                            {
                                 src: 'assets/img/projects/refractarios/refractarios-motores.webp',
                                 label: 'Heavy Motor Power Wiring',
                             },
@@ -899,7 +908,7 @@ export default function Welcome() {
                 {
                     client: 'CVG Ferrominera',
                     desc: '13.8kV/4.16kV protections and Hardox 500 chutes',
-                    img: 'assets/img/projects/plusandex/plusandex-equipos.webp',
+                    img: 'assets/img/projects/ferrominera/ferrominera-pellas.webp',
                     modal: {
                         title: 'CVG FERROMINERA ORINOCO',
                         subtitle: 'Pellet Plant - Protections & Wear Resistance',
@@ -934,20 +943,20 @@ export default function Welcome() {
                 },
                 {
                     client: 'RELANSA',
-                    desc: '150 HP VFD system and process automation',
-                    img: 'assets/img/projects/plusandex/plusandex-tablero.webp',
+                    desc: 'Motive power feeders and VFD drive integration for mills',
+                    img: 'assets/img/projects/relansa/relansa-vfd.webp',
                     modal: {
                         title: 'RELANSA',
-                        subtitle: 'Automation & Motive Power',
+                        subtitle: 'Power Feeders & Variable Frequency Drives',
                         services: [
-                            '150 HP Variable Frequency Drive',
-                            'Process automation engineering',
-                            'Industrial control switchgear',
-                            'Energy optimization',
-                            'Monitoring and supervision',
+                            'VFD integration for ball mills',
+                            'Vibrating mills 1 and 2 upgrades',
+                            'Heavy power feeders',
+                            'ABB OT250E03P disconnect switches',
+                            'Heavy-duty conduit cabling',
                         ],
                         description:
-                            'Modernization of drive system with 150 HP variable frequency drive for continuous recovery processes.',
+                            'Power feeders laying, disconnect switchgear installation, and variable frequency drive (VFD) integration for industrial ball mills and vibrating mills.',
                     },
                 },
                 {
@@ -1314,7 +1323,7 @@ export default function Welcome() {
                                                     className="group relative aspect-[16/9] overflow-hidden rounded-[2.5rem] border-4 border-white bg-slate-200 shadow-xl"
                                                 >
                                                     <img
-                                                        src={img.src}
+                                                        src={getAsset(img.src)}
                                                         alt={img.label}
                                                         className="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-110"
                                                     />
@@ -1447,9 +1456,9 @@ export default function Welcome() {
                                 {/* Image */}
                                 <div className="mb-6 overflow-hidden rounded-2xl">
                                     <img
-                                        src={activeOilGasProject.img}
+                                        src={getAsset(activeOilGasProject.img)}
                                         alt={activeOilGasProject.client}
-                                        className="h-48 w-full object-cover"
+                                        className="h-64 w-full object-cover"
                                     />
                                 </div>
 
@@ -1666,7 +1675,7 @@ export default function Welcome() {
                                                             className="group relative aspect-[16/10] overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm"
                                                         >
                                                             <img
-                                                                src={img.src}
+                                                                src={getAsset(img.src)}
                                                                 alt={img.label}
                                                                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                                                             />
@@ -2056,7 +2065,7 @@ export default function Welcome() {
             <nav className="glass-nav fixed top-0 z-50 flex w-full items-center justify-between px-6 py-3 transition-all md:px-12">
                 <a href="#" className="flex items-center gap-3">
                     <img
-                        src="assets/img/Ingeobras_logo.png"
+                        src={getAsset('assets/img/Ingeobras_logo.png')}
                         alt="INGEOBRAS Logo"
                         className="h-12 w-auto object-contain"
                         onError={(e) => {
@@ -2184,7 +2193,7 @@ export default function Welcome() {
                             {flyerImages.map((src, index) => (
                                 <img
                                     key={index}
-                                    src={src}
+                                    src={getAsset(src)}
                                     alt={`Ingeobras Flyer ${index + 1}`}
                                     className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-1000 ${
                                         index === currentFlyer
@@ -2279,7 +2288,7 @@ export default function Welcome() {
                             >
                                 <div className="aspect-[4/3] overflow-hidden">
                                     <img
-                                        src={proj.img}
+                                        src={getAsset(proj.img)}
                                         alt={proj.client}
                                         className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                                     />
@@ -2352,10 +2361,10 @@ export default function Welcome() {
                                         <img
                                             src={
                                                 i === 0
-                                                    ? 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=600'
+                                                    ? getAsset('assets/img/roraima in.jpg')
                                                     : i === 1
-                                                      ? 'https://images.unsplash.com/photo-1533073526757-2c8ca1df9f1c?auto=format&fit=crop&q=80&w=600'
-                                                      : 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&q=80&w=600'
+                                                      ? getAsset('assets/img/Ingeobras-5.png')
+                                                      : getAsset('assets/img/projects/plusandex/plusandex-chiller.webp')
                                             }
                                             alt={svc.title}
                                             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
@@ -2444,7 +2453,7 @@ export default function Welcome() {
                                     {proj.image ? (
                                         <div className="relative h-48 w-full overflow-hidden bg-slate-900">
                                             <img
-                                                src={proj.image}
+                                                src={getAsset(proj.image)}
                                                 alt={proj.client}
                                                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                                             />
@@ -2474,7 +2483,7 @@ export default function Welcome() {
                                     ) : (
                                         <div className="relative flex h-48 items-center justify-center bg-gradient-to-br from-slate-50 to-slate-100 p-6">
                                             <img
-                                                src={proj.logo}
+                                                src={getAsset(proj.logo)}
                                                 alt={proj.client}
                                                 className="max-h-24 max-w-[80%] object-contain transition-transform duration-500 group-hover:scale-110"
                                             />
@@ -2713,7 +2722,7 @@ export default function Welcome() {
                     <div className="reveal">
                         <div className="group relative flex aspect-video items-center justify-center overflow-hidden rounded-3xl border border-slate-700 bg-slate-800 p-8 text-center">
                             <img
-                                src="assets/img/Ingeobras 8.png"
+                                src={getAsset('assets/img/Ingeobras 8.png')}
                                 alt="Cobertura Nacional"
                                 className="h-full w-full scale-95 object-contain opacity-70 transition-all group-hover:scale-100 group-hover:opacity-100"
                             />

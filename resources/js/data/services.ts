@@ -11,11 +11,11 @@ export const services: Service[] = [
             tagline: 'Transformamos espacios críticos en entornos funcionales y estéticos bajo normativas internacionales.',
             gallery: [
                 {
-                    src: '/assets/img/roraima in.jpg',
+                    src: 'assets/img/roraima in.jpg',
                     label: 'Remodelación Corporativa y Hotelera',
                 },
                 {
-                    src: '/assets/img/pdvsa.jpg',
+                    src: 'assets/img/pdvsa.jpg',
                     label: 'Infraestructura Industrial',
                 },
             ],
@@ -61,11 +61,11 @@ export const services: Service[] = [
             tagline: 'Solidez desde la base: Preparación de terrenos para el desarrollo energético nacional.',
             gallery: [
                 {
-                    src: '/assets/img/pdvsa.jpg',
+                    src: 'assets/img/pdvsa.jpg',
                     label: 'Desarrollo de Terrazas Industriales',
                 },
                 {
-                    src: '/assets/img/Ingeobras-5.png',
+                    src: 'assets/img/Ingeobras-5.png',
                     label: 'Maquinaria y Movimiento de Tierra',
                 },
             ],
@@ -101,19 +101,19 @@ export const services: Service[] = [
             tagline: 'Excelencia en Ingeniería de Potencia, Automatización y Climatización de Precisión.',
             gallery: [
                 {
-                    src: '/assets/img/projects/plusandex/plusandex-chiller.webp',
+                    src: 'assets/img/projects/plusandex/plusandex-chiller.webp',
                     label: 'Sistemas de Agua Helada & Chillers',
                 },
                 {
-                    src: '/assets/img/projects/plusandex/plusandex-tablero.webp',
+                    src: 'assets/img/projects/plusandex/plusandex-tablero.webp',
                     label: 'Tableros y Control Electromecánico ABB',
                 },
                 {
-                    src: '/assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
+                    src: 'assets/img/projects/refractarios/refractarios-vfd-tablero.webp',
                     label: 'Variadores de Frecuencia VFD 95 kW',
                 },
                 {
-                    src: '/assets/img/projects/plusandex/plusandex-laboratorio.webp',
+                    src: 'assets/img/projects/plusandex/plusandex-laboratorio.webp',
                     label: 'Salas Limpias & Control Farmacéutico',
                 },
             ],

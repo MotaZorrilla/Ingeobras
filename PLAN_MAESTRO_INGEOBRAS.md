@@ -776,6 +776,24 @@ Tras la inspección profunda de 67 registros fotográficos en alta resolución e
    - 25 tests unitarios en Vitest ejecutados y aprobados al 100%.
    - Compilación de producción con Vite (`npm run build`) validada con éxito.
 
+6. **Sub-fase 20.1: Corrección de Orientación EXIF, Fidelidad Técnica y Despliegue en Homelab (22/09/2026):**
+   - **Corrección de Orientación EXIF (90°):** Procesamiento de imágenes de campo tomadas con smartphone utilizando `ImageOps.exif_transpose` (Pillow). Las fotografías verticales de tableros, piping y personal con tag EXIF Orientation 6 fueron corregidas a dimensiones verticales nativas (1200x1600 y 810x1080), eliminando cualquier deformación o rotación horizontal errónea en la web.
+   - **Fidelidad y Correspondencia Técnica 100%:**
+     - *CVG Ferrominera:* Se eliminaron fotos de laboratorio farmacéutico erróneamente atribuidas; se incorporó la fotografía técnica de inspección en campo en la Planta de Pellas (`ferrominera-pellas.webp`).
+     - *RELANSA:* Se incorporó la fotografía auténtica del equipo técnico de Ingeobras frente al tablero de variador de frecuencia en taller (`relansa-vfd.webp`), con ficha técnica ajustada al Informe Técnico de Finalización Parcial de Obra (seccionadores ABB OT250E03P, variador Vacon 95 kW, molinos vibratorios 1 y 2).
+     - *CVG Refractarios:* Tableros VFD de 95 kW (`refractarios-vfd-tablero.webp`) presentados en vertical con nitidez.
+   - **Erradicación Total de Imágenes Genéricas (Unsplash):** Las 3 tarjetas de la sección de Servicios fueron actualizadas con proyectos reales:
+     - *Ingeniería Civil:* Hotel Roraima Inn (`roraima in.jpg`).
+     - *Vialidad:* Movimiento de tierras con maquinaria pesada (`Ingeobras-5.png`).
+     - *Electromecánica:* Planta de agua helada y tuberías aisladas (`plusandex-chiller.webp`).
+   - **Resolución de Subrutas Homelab y Cache-Busting:**
+     - Configuración de `<base href="{{ rtrim(url('/'), '/') }}/">` en `resources/views/app.blade.php`.
+     - Implementación de la utilidad `getAsset(path)` (`resources/js/lib/asset.ts`) para asegurar resolución correcta bajo `lab.motazorrilla.com/ingeobras/` y anulación de caché de borde Cloudflare mediante query string versionada (`?v=20260922_2`).
+   - **Auditoría E2E en Vivo con Chrome DevTools MCP:**
+     - Comprobación automatizada de 20/20 imágenes en la página principal con `naturalWidth > 0` (0 imágenes rotas).
+     - Inspección interactiva de todos los modales (3 Servicios, 4 Proyectos Emblemáticos con galerías fotográficas, y 6 Proyectos Industriales/Oil & Gas), certificando que cada modal abre sin errores y muestra las fotos correspondientes en posición vertical y alta resolución.
+
 ---
 
-**Última actualización:** 22 de Septiembre de 2026
+**Última actualización:** 22 de Septiembre de 2026 - Fase 20 / Sub-fase 20.1 Completada y Verificada en Producción Homelab
+
